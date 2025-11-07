@@ -1,0 +1,11 @@
+<GroundOverlay>
+  <name>E731.825k N676.762k</name>
+  <Icon><href>Las2Dem.tif</href></Icon>
+  <LatLonBox>
+  <south>6.1185551612</south>
+  <west>5.0947517308</west>
+  <north>6.1197489668</north>
+  <east>5.0956283172</east>
+  <rotation>-0.2234403428</rotation>
+  </LatLonBox>
+</GroundOverlay>
